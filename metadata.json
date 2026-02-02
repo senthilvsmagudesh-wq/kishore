@@ -1,0 +1,7 @@
+{
+  "name": "Eco-guard AI",
+  "description": "An AI-powered waste management system for automated classification, real-time IoT bin monitoring, and sustainable city analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
